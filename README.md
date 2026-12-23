@@ -2,6 +2,8 @@
 
 ## Dashboard preview
 
+![Dashboard preview](dashboard_preview.png)
+
 ![Monthly complaint volume](monthly_volume.png)
 
 ![Complaints by channel](by_channel.png)
@@ -38,7 +40,7 @@ No response time, resolution time, agent, AHT or CSAT fields exist in this datas
 
 ## Files
 - monthly_summary.csv, channel_summary.csv, status_summary.csv
-- monthly_volume.png, by_channel.png
+- dashboard_preview.png, monthly_volume.png, by_channel.png
 - support_operations_dashboard.xlsx (KPI, monthly, channel, status, state and theme sheets with charts)
 - queries.sql (10 business questions)
 - kpis.json
