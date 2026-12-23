@@ -1,0 +1,19 @@
+{
+  "raw_rows": 2224,
+  "clean_rows": 2224,
+  "date_min": "2015-01-04",
+  "date_max": "2015-12-06",
+  "states": 43,
+  "cities": 928,
+  "top_channel": "Customer Care Call",
+  "top_channel_share": 50.314748201438846,
+  "top_status": "Solved",
+  "top_status_share": 43.75,
+  "top_state": "Georgia",
+  "top_state_tickets": 288,
+  "peak_month": "2015-06",
+  "peak_month_tickets": 1046,
+  "top_theme": "Internet speed/connectivity",
+  "top_theme_tickets": 647,
+  "on_behalf_pct": 9.127697841726619
+}
